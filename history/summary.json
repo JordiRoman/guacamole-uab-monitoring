@@ -4,13 +4,13 @@
     "url": "https://guacamed.uab.cat/guacamole/",
     "icon": "https://icons.duckduckgo.com/ip3/guacamed.uab.cat.ico",
     "slug": "guaca-med",
-    "status": "up",
+    "status": "down",
     "uptime": "97.72%",
-    "uptimeDay": "39.75%",
-    "uptimeWeek": "85.35%",
-    "uptimeMonth": "94.82%",
-    "uptimeYear": "95.43%",
-    "time": 1457,
+    "uptimeDay": "35.68%",
+    "uptimeWeek": "84.76%",
+    "uptimeMonth": "94.68%",
+    "uptimeYear": "95.42%",
+    "time": 1459,
     "timeDay": 892,
     "timeWeek": 947,
     "timeMonth": 1135,
@@ -49,7 +49,7 @@
       "2026-12-13": 794,
       "2026-12-26": 134,
       "2026-12-29": 476,
-      "2026-12-30": 868
+      "2026-12-30": 927
     }
   },
   {
@@ -57,13 +57,13 @@
     "url": "https://alvocatcib.uab.cat/guacamole/",
     "icon": "https://icons.duckduckgo.com/ip3/alvocatcib.uab.cat.ico",
     "slug": "guaca-cib",
-    "status": "up",
+    "status": "down",
     "uptime": "98.93%",
-    "uptimeDay": "40.08%",
-    "uptimeWeek": "85.49%",
-    "uptimeMonth": "94.86%",
-    "uptimeYear": "95.45%",
-    "time": 1756,
+    "uptimeDay": "36.35%",
+    "uptimeWeek": "84.96%",
+    "uptimeMonth": "94.74%",
+    "uptimeYear": "95.44%",
+    "time": 1743,
     "timeDay": 911,
     "timeWeek": 1194,
     "timeMonth": 1182,
@@ -102,7 +102,7 @@
       "2026-12-13": 789,
       "2026-12-26": 129,
       "2026-12-29": 471,
-      "2026-12-30": 863
+      "2026-12-30": 917
     }
   },
   {
@@ -110,13 +110,13 @@
     "url": "https://aules.sbd.uab.cat/guacamole/",
     "icon": "https://icons.duckduckgo.com/ip3/aules.sbd.uab.cat.ico",
     "slug": "guaca-sbd",
-    "status": "up",
+    "status": "down",
     "uptime": "98.56%",
-    "uptimeDay": "72.73%",
-    "uptimeWeek": "90.25%",
-    "uptimeMonth": "95.97%",
-    "uptimeYear": "95.56%",
-    "time": 1489,
+    "uptimeDay": "69.33%",
+    "uptimeWeek": "89.76%",
+    "uptimeMonth": "95.86%",
+    "uptimeYear": "95.55%",
+    "time": 1476,
     "timeDay": 752,
     "timeWeek": 922,
     "timeMonth": 1172,
@@ -155,7 +155,7 @@
       "2026-12-13": 784,
       "2026-12-26": 124,
       "2026-12-29": 466,
-      "2026-12-30": 393
+      "2026-12-30": 442
     }
   },
   {
@@ -163,12 +163,12 @@
     "url": "https://serim-guacamole.uab.cat/guacamole/",
     "icon": "https://icons.duckduckgo.com/ip3/serim-guacamole.uab.cat.ico",
     "slug": "guaca-fti",
-    "status": "up",
+    "status": "down",
     "uptime": "98.90%",
-    "uptimeDay": "73.06%",
-    "uptimeWeek": "90.39%",
-    "uptimeMonth": "96.01%",
-    "uptimeYear": "95.58%",
+    "uptimeDay": "70.00%",
+    "uptimeWeek": "89.95%",
+    "uptimeMonth": "95.91%",
+    "uptimeYear": "95.57%",
     "time": 1108,
     "timeDay": 1090,
     "timeWeek": 998,
@@ -208,7 +208,7 @@
       "2026-12-13": 779,
       "2026-12-26": 119,
       "2026-12-29": 461,
-      "2026-12-30": 388
+      "2026-12-30": 432
     }
   },
   {
@@ -216,11 +216,11 @@
     "url": "https://aules.fee.uab.cat/guacamole/",
     "icon": "https://icons.duckduckgo.com/ip3/aules.fee.uab.cat.ico",
     "slug": "guaca-eie",
-    "status": "up",
+    "status": "down",
     "uptime": "98.48%",
-    "uptimeDay": "73.40%",
-    "uptimeWeek": "90.54%",
-    "uptimeMonth": "96.05%",
+    "uptimeDay": "70.67%",
+    "uptimeWeek": "90.15%",
+    "uptimeMonth": "95.96%",
     "uptimeYear": "95.60%",
     "time": 1117,
     "timeDay": 1270,
@@ -261,7 +261,7 @@
       "2026-12-13": 774,
       "2026-12-26": 114,
       "2026-12-29": 457,
-      "2026-12-30": 383
+      "2026-12-30": 422
     }
   },
   {
@@ -269,13 +269,13 @@
     "url": "https://guacavet.uab.cat/guacamole/",
     "icon": "https://icons.duckduckgo.com/ip3/guacavet.uab.cat.ico",
     "slug": "guaca-vet",
-    "status": "up",
+    "status": "down",
     "uptime": "97.88%",
-    "uptimeDay": "73.73%",
-    "uptimeWeek": "90.68%",
-    "uptimeMonth": "96.10%",
+    "uptimeDay": "71.34%",
+    "uptimeWeek": "90.34%",
+    "uptimeMonth": "96.02%",
     "uptimeYear": "95.62%",
-    "time": 1078,
+    "time": 1079,
     "timeDay": 1041,
     "timeWeek": 961,
     "timeMonth": 905,
@@ -314,7 +314,7 @@
       "2026-12-13": 769,
       "2026-12-26": 109,
       "2026-12-29": 452,
-      "2026-12-30": 378
+      "2026-12-30": 412
     }
   },
   {
@@ -334,7 +334,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-30": 904,
+      "2026-12-30": 1333,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
@@ -706,13 +706,13 @@
     "url": "https://aperture.uab.cat/guacamole/",
     "icon": "https://icons.duckduckgo.com/ip3/aperture.uab.cat.ico",
     "slug": "guaca-ee",
-    "status": "up",
+    "status": "down",
     "uptime": "97.57%",
-    "uptimeDay": "74.07%",
-    "uptimeWeek": "90.82%",
-    "uptimeMonth": "96.14%",
-    "uptimeYear": "95.65%",
-    "time": 1164,
+    "uptimeDay": "72.35%",
+    "uptimeWeek": "90.58%",
+    "uptimeMonth": "96.09%",
+    "uptimeYear": "95.64%",
+    "time": 1166,
     "timeDay": 1129,
     "timeWeek": 990,
     "timeMonth": 1260,
@@ -751,7 +751,7 @@
       "2026-12-13": 765,
       "2026-12-26": 105,
       "2026-12-29": 447,
-      "2026-12-30": 373
+      "2026-12-30": 398
     }
   },
   {
@@ -759,12 +759,12 @@
     "url": "https://aules.ccss.uab.cat/guacamole/",
     "icon": "https://icons.duckduckgo.com/ip3/aules.ccss.uab.cat.ico",
     "slug": "guaca-soc",
-    "status": "up",
+    "status": "down",
     "uptime": "99.00%",
-    "uptimeDay": "74.40%",
-    "uptimeWeek": "90.97%",
-    "uptimeMonth": "96.19%",
-    "uptimeYear": "95.67%",
+    "uptimeDay": "73.02%",
+    "uptimeWeek": "90.77%",
+    "uptimeMonth": "96.14%",
+    "uptimeYear": "95.66%",
     "time": 1297,
     "timeDay": 1117,
     "timeWeek": 1057,
@@ -803,7 +803,7 @@
       "2026-12-13": 760,
       "2026-12-26": 100,
       "2026-12-29": 442,
-      "2026-12-30": 369
+      "2026-12-30": 389
     }
   },
   {
@@ -811,13 +811,13 @@
     "url": "https://guacaedu.uab.cat/guacamole/",
     "icon": "https://icons.duckduckgo.com/ip3/guacaedu.uab.cat.ico",
     "slug": "guaca-edu",
-    "status": "up",
+    "status": "down",
     "uptime": "98.78%",
-    "uptimeDay": "74.74%",
-    "uptimeWeek": "91.11%",
-    "uptimeMonth": "96.23%",
-    "uptimeYear": "95.69%",
-    "time": 830,
+    "uptimeDay": "73.69%",
+    "uptimeWeek": "90.96%",
+    "uptimeMonth": "96.20%",
+    "uptimeYear": "95.68%",
+    "time": 831,
     "timeDay": 579,
     "timeWeek": 491,
     "timeMonth": 616,
@@ -855,7 +855,7 @@
       "2026-12-13": 755,
       "2026-12-26": 95,
       "2026-12-29": 437,
-      "2026-12-30": 364
+      "2026-12-30": 379
     }
   },
   {
@@ -864,18 +864,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/guacallet.uab.cat.ico",
     "slug": "guaca-llet",
     "status": "down",
-    "uptime": "87.67%",
+    "uptime": "87.65%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "44.31%",
+    "uptimeYear": "44.23%",
     "time": 1106,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-30": 904,
+      "2026-12-30": 1333,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
@@ -1087,18 +1087,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/guacapsico.uab.cat.ico",
     "slug": "guaca-psico",
     "status": "down",
-    "uptime": "87.67%",
+    "uptime": "87.65%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "44.31%",
+    "uptimeYear": "44.23%",
     "time": 1250,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-30": 904,
+      "2026-12-30": 1333,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
@@ -1309,10 +1309,10 @@
     "url": "https://aules.liam.uab.cat/guacamole/",
     "icon": "https://icons.duckduckgo.com/ip3/aules.liam.uab.cat.ico",
     "slug": "guaca-liam",
-    "status": "up",
+    "status": "down",
     "uptime": "98.51%",
-    "uptimeDay": "75.71%",
-    "uptimeWeek": "91.53%",
+    "uptimeDay": "75.67%",
+    "uptimeWeek": "91.52%",
     "uptimeMonth": "96.36%",
     "uptimeYear": "95.76%",
     "time": 861,
@@ -1350,7 +1350,7 @@
       "2026-12-13": 741,
       "2026-12-26": 81,
       "2026-12-29": 423,
-      "2026-12-30": 350
+      "2026-12-30": 351
     }
   }
 ]
