@@ -5,14 +5,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/guacamed.uab.cat.ico",
     "slug": "guaca-med",
     "status": "down",
-    "uptime": "97.69%",
+    "uptime": "97.68%",
     "uptimeDay": "57.35%",
-    "uptimeWeek": "78.00%",
-    "uptimeMonth": "93.13%",
-    "uptimeYear": "95.29%",
-    "time": 1425,
+    "uptimeWeek": "74.21%",
+    "uptimeMonth": "92.25%",
+    "uptimeYear": "95.22%",
+    "time": 1414,
     "timeDay": 1071,
-    "timeWeek": 936,
+    "timeWeek": 1007,
     "timeMonth": 1133,
     "timeYear": 1318,
     "dailyMinutesDown": {
@@ -50,7 +50,8 @@
       "2026-12-26": 134,
       "2026-12-29": 476,
       "2026-12-30": 1034,
-      "2026-12-31": 576
+      "2026-12-31": 614,
+      "2027-01-01": 343
     }
   },
   {
@@ -59,14 +60,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/alvocatcib.uab.cat.ico",
     "slug": "guaca-cib",
     "status": "down",
-    "uptime": "98.90%",
+    "uptime": "98.88%",
     "uptimeDay": "57.69%",
-    "uptimeWeek": "78.24%",
-    "uptimeMonth": "93.19%",
-    "uptimeYear": "95.31%",
-    "time": 1720,
+    "uptimeWeek": "74.45%",
+    "uptimeMonth": "92.32%",
+    "uptimeYear": "95.24%",
+    "time": 1708,
     "timeDay": 906,
-    "timeWeek": 1184,
+    "timeWeek": 1285,
     "timeMonth": 1173,
     "timeYear": 1297,
     "dailyMinutesDown": {
@@ -104,7 +105,8 @@
       "2026-12-26": 129,
       "2026-12-29": 471,
       "2026-12-30": 1024,
-      "2026-12-31": 571
+      "2026-12-31": 609,
+      "2027-01-01": 343
     }
   },
   {
@@ -113,14 +115,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/aules.sbd.uab.cat.ico",
     "slug": "guaca-sbd",
     "status": "down",
-    "uptime": "98.53%",
+    "uptime": "98.52%",
     "uptimeDay": "58.02%",
-    "uptimeWeek": "83.09%",
-    "uptimeMonth": "94.32%",
-    "uptimeYear": "95.42%",
+    "uptimeWeek": "79.31%",
+    "uptimeMonth": "93.45%",
+    "uptimeYear": "95.35%",
     "time": 1441,
     "timeDay": 906,
-    "timeWeek": 936,
+    "timeWeek": 1014,
     "timeMonth": 1163,
     "timeYear": 1169,
     "dailyMinutesDown": {
@@ -158,7 +160,8 @@
       "2026-12-26": 124,
       "2026-12-29": 466,
       "2026-12-30": 549,
-      "2026-12-31": 566
+      "2026-12-31": 605,
+      "2027-01-01": 343
     }
   },
   {
@@ -167,14 +170,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/serim-guacamole.uab.cat.ico",
     "slug": "guaca-fti",
     "status": "down",
-    "uptime": "98.87%",
+    "uptime": "98.85%",
     "uptimeDay": "58.36%",
-    "uptimeWeek": "83.33%",
-    "uptimeMonth": "94.39%",
-    "uptimeYear": "95.45%",
-    "time": 1109,
+    "uptimeWeek": "79.55%",
+    "uptimeMonth": "93.52%",
+    "uptimeYear": "95.37%",
+    "time": 1099,
     "timeDay": 781,
-    "timeWeek": 965,
+    "timeWeek": 1059,
     "timeMonth": 1061,
     "timeYear": 1039,
     "dailyMinutesDown": {
@@ -212,7 +215,8 @@
       "2026-12-26": 119,
       "2026-12-29": 461,
       "2026-12-30": 539,
-      "2026-12-31": 561
+      "2026-12-31": 600,
+      "2027-01-01": 343
     }
   },
   {
@@ -221,14 +225,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/aules.fee.uab.cat.ico",
     "slug": "guaca-eie",
     "status": "down",
-    "uptime": "98.46%",
+    "uptime": "98.44%",
     "uptimeDay": "58.69%",
-    "uptimeWeek": "83.57%",
-    "uptimeMonth": "94.45%",
-    "uptimeYear": "95.47%",
+    "uptimeWeek": "79.79%",
+    "uptimeMonth": "93.58%",
+    "uptimeYear": "95.40%",
     "time": 1108,
     "timeDay": 768,
-    "timeWeek": 990,
+    "timeWeek": 1077,
     "timeMonth": 982,
     "timeYear": 957,
     "dailyMinutesDown": {
@@ -266,7 +270,8 @@
       "2026-12-26": 114,
       "2026-12-29": 457,
       "2026-12-30": 529,
-      "2026-12-31": 556
+      "2026-12-31": 595,
+      "2027-01-01": 343
     }
   },
   {
@@ -275,14 +280,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/guacavet.uab.cat.ico",
     "slug": "guaca-vet",
     "status": "down",
-    "uptime": "97.86%",
+    "uptime": "97.84%",
     "uptimeDay": "59.03%",
-    "uptimeWeek": "83.81%",
-    "uptimeMonth": "94.52%",
-    "uptimeYear": "95.49%",
+    "uptimeWeek": "80.03%",
+    "uptimeMonth": "93.65%",
+    "uptimeYear": "95.42%",
     "time": 1059,
     "timeDay": 956,
-    "timeWeek": 983,
+    "timeWeek": 1081,
     "timeMonth": 907,
     "timeYear": 963,
     "dailyMinutesDown": {
@@ -320,7 +325,8 @@
       "2026-12-26": 109,
       "2026-12-29": 452,
       "2026-12-30": 519,
-      "2026-12-31": 551
+      "2026-12-31": 590,
+      "2027-01-01": 343
     }
   },
   {
@@ -340,7 +346,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-31": 1401,
+      "2027-01-01": 343,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -703,8 +710,7 @@
       "2026-01-05": 1440,
       "2026-01-04": 1440,
       "2026-01-03": 1440,
-      "2026-01-02": 1440,
-      "2026-01-01": 1440
+      "2026-01-02": 1440
     }
   },
   {
@@ -714,13 +720,13 @@
     "slug": "guaca-ee",
     "status": "down",
     "uptime": "97.55%",
-    "uptimeDay": "61.08%",
+    "uptimeDay": "87.55%",
     "uptimeWeek": "84.34%",
     "uptimeMonth": "94.65%",
     "uptimeYear": "95.52%",
-    "time": 1170,
+    "time": 1172,
     "timeDay": 1083,
-    "timeWeek": 1000,
+    "timeWeek": 1085,
     "timeMonth": 1254,
     "timeYear": 1207,
     "dailyMinutesDown": {
@@ -767,14 +773,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/aules.ccss.uab.cat.ico",
     "slug": "guaca-soc",
     "status": "down",
-    "uptime": "98.97%",
+    "uptime": "98.96%",
     "uptimeDay": "59.70%",
-    "uptimeWeek": "84.33%",
-    "uptimeMonth": "94.66%",
-    "uptimeYear": "95.54%",
-    "time": 1294,
+    "uptimeWeek": "80.55%",
+    "uptimeMonth": "93.79%",
+    "uptimeYear": "95.47%",
+    "time": 1286,
     "timeDay": 1063,
-    "timeWeek": 1064,
+    "timeWeek": 1176,
     "timeMonth": 1038,
     "timeYear": 1101,
     "dailyMinutesDown": {
@@ -811,7 +817,8 @@
       "2026-12-26": 100,
       "2026-12-29": 442,
       "2026-12-30": 496,
-      "2026-12-31": 542
+      "2026-12-31": 580,
+      "2027-01-01": 343
     }
   },
   {
@@ -820,14 +827,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/guacaedu.uab.cat.ico",
     "slug": "guaca-edu",
     "status": "down",
-    "uptime": "98.75%",
+    "uptime": "98.74%",
     "uptimeDay": "60.03%",
-    "uptimeWeek": "84.57%",
-    "uptimeMonth": "94.73%",
-    "uptimeYear": "95.56%",
-    "time": 831,
+    "uptimeWeek": "80.79%",
+    "uptimeMonth": "93.86%",
+    "uptimeYear": "95.49%",
+    "time": 832,
     "timeDay": 617,
-    "timeWeek": 513,
+    "timeWeek": 548,
     "timeMonth": 616,
     "timeYear": 631,
     "dailyMinutesDown": {
@@ -864,7 +871,8 @@
       "2026-12-26": 95,
       "2026-12-29": 437,
       "2026-12-30": 486,
-      "2026-12-31": 537
+      "2026-12-31": 575,
+      "2027-01-01": 343
     }
   },
   {
@@ -873,18 +881,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/guacallet.uab.cat.ico",
     "slug": "guaca-llet",
     "status": "down",
-    "uptime": "87.60%",
+    "uptime": "87.58%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
-    "uptimeYear": "43.95%",
-    "time": 1109,
+    "uptimeYear": "43.87%",
+    "time": 1111,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-31": 1402,
+      "2027-01-01": 343,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -1097,18 +1106,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/guacapsico.uab.cat.ico",
     "slug": "guaca-psico",
     "status": "down",
-    "uptime": "87.60%",
+    "uptime": "87.58%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
-    "uptimeYear": "43.95%",
-    "time": 1253,
+    "uptimeYear": "43.87%",
+    "time": 1256,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-31": 1402,
+      "2027-01-01": 343,
+      "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -1321,14 +1331,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/aules.liam.uab.cat.ico",
     "slug": "guaca-liam",
     "status": "down",
-    "uptime": "98.48%",
+    "uptime": "98.47%",
     "uptimeDay": "61.01%",
-    "uptimeWeek": "85.27%",
-    "uptimeMonth": "94.92%",
-    "uptimeYear": "95.64%",
-    "time": 851,
+    "uptimeWeek": "81.49%",
+    "uptimeMonth": "94.05%",
+    "uptimeYear": "95.57%",
+    "time": 852,
     "timeDay": 791,
-    "timeWeek": 912,
+    "timeWeek": 1000,
     "timeMonth": 960,
     "timeYear": 897,
     "dailyMinutesDown": {
@@ -1362,7 +1372,8 @@
       "2026-12-26": 81,
       "2026-12-29": 423,
       "2026-12-30": 457,
-      "2026-12-31": 524
+      "2026-12-31": 562,
+      "2027-01-01": 343
     }
   }
 ]
